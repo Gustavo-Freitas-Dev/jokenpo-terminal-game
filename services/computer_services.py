@@ -4,5 +4,5 @@ opcoes_jogadas = ['Pedra', 'Papel', 'Tesoura']
 
 def jogada_computador():
     jogada = random.choice(opcoes_jogadas)
-    print(jogada)
+    return jogada.upper()
 
